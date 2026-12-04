@@ -1,40 +1,30 @@
 {
  "grupper": [
   {
-   "id": "A_skyvedor_bak",
-   "glb": "A_skyvedor_bak.glb",
-   "type": "skuff",
+   "id": "A_dor_nedre_venstre",
+   "glb": "A_dor_nedre_venstre.glb",
+   "type": "dor",
    "pivot": [
-    0,
-    0,
-    0
+    83,
+    490.0,
+    400
    ],
-   "slag": 260.1,
-   "retn": [
-    1,
-    0,
-    0
-   ],
-   "indre": false,
-   "dor": null
+   "vinkel": 105.0,
+   "fortegn": -1,
+   "indre": false
   },
   {
-   "id": "A_skyvedor_front",
-   "glb": "A_skyvedor_front.glb",
-   "type": "skuff",
+   "id": "A_dor_nedre_hoyre",
+   "glb": "A_dor_nedre_hoyre.glb",
+   "type": "dor",
    "pivot": [
-    0,
-    0,
-    0
+    677,
+    490.0,
+    400
    ],
-   "slag": 260.1,
-   "retn": [
-    -1,
-    0,
-    0
-   ],
-   "indre": false,
-   "dor": null
+   "vinkel": 105.0,
+   "fortegn": 1,
+   "indre": false
   },
   {
    "id": "A_dor_ovre_venstre",
@@ -103,6 +93,294 @@
   }
  ],
  "beslag": [
+  {
+   "art": "BLUM_71B3590_KOPP",
+   "glb": "BLUM_71B3590_KOPP.glb",
+   "gruppe": "A_dor_nedre_venstre",
+   "navn": "A dør nedre venstre hengsel z202 Blum 71B3590",
+   "matrise": [
+    -1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0,
+    99.0,
+    201.5,
+    342.7,
+    1.0
+   ]
+  },
+  {
+   "art": "BLUM_71B3590_ARM",
+   "glb": "BLUM_71B3590_ARM.glb",
+   "gruppe": null,
+   "navn": "A dør nedre venstre hengsel z202 Blum 71B3590",
+   "matrise": [
+    -1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0,
+    99.0,
+    201.5,
+    342.7,
+    1.0
+   ]
+  },
+  {
+   "art": "BLUM_177H3100E",
+   "glb": "BLUM_177H3100E.glb",
+   "gruppe": null,
+   "navn": "A dør nedre venstre montasjeplate z202 Blum 177H3100E",
+   "matrise": [
+    -1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0,
+    99.0,
+    201.5,
+    344.0,
+    1.0
+   ]
+  },
+  {
+   "art": "BLUM_71B3590_KOPP",
+   "glb": "BLUM_71B3590_KOPP.glb",
+   "gruppe": "A_dor_nedre_venstre",
+   "navn": "A dør nedre venstre hengsel z778 Blum 71B3590",
+   "matrise": [
+    -1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0,
+    99.0,
+    778.5,
+    342.7,
+    1.0
+   ]
+  },
+  {
+   "art": "BLUM_71B3590_ARM",
+   "glb": "BLUM_71B3590_ARM.glb",
+   "gruppe": null,
+   "navn": "A dør nedre venstre hengsel z778 Blum 71B3590",
+   "matrise": [
+    -1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0,
+    99.0,
+    778.5,
+    342.7,
+    1.0
+   ]
+  },
+  {
+   "art": "BLUM_177H3100E",
+   "glb": "BLUM_177H3100E.glb",
+   "gruppe": null,
+   "navn": "A dør nedre venstre montasjeplate z778 Blum 177H3100E",
+   "matrise": [
+    -1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0,
+    99.0,
+    778.5,
+    344.0,
+    1.0
+   ]
+  },
+  {
+   "art": "BLUM_71B3590_KOPP",
+   "glb": "BLUM_71B3590_KOPP.glb",
+   "gruppe": "A_dor_nedre_hoyre",
+   "navn": "A dør nedre høyre hengsel z202 Blum 71B3590",
+   "matrise": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    661.0,
+    201.5,
+    342.7,
+    1.0
+   ]
+  },
+  {
+   "art": "BLUM_71B3590_ARM",
+   "glb": "BLUM_71B3590_ARM.glb",
+   "gruppe": null,
+   "navn": "A dør nedre høyre hengsel z202 Blum 71B3590",
+   "matrise": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    661.0,
+    201.5,
+    342.7,
+    1.0
+   ]
+  },
+  {
+   "art": "BLUM_177H3100E",
+   "glb": "BLUM_177H3100E.glb",
+   "gruppe": null,
+   "navn": "A dør nedre høyre montasjeplate z202 Blum 177H3100E",
+   "matrise": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    661.0,
+    201.5,
+    344.0,
+    1.0
+   ]
+  },
+  {
+   "art": "BLUM_71B3590_KOPP",
+   "glb": "BLUM_71B3590_KOPP.glb",
+   "gruppe": "A_dor_nedre_hoyre",
+   "navn": "A dør nedre høyre hengsel z778 Blum 71B3590",
+   "matrise": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    661.0,
+    778.5,
+    342.7,
+    1.0
+   ]
+  },
+  {
+   "art": "BLUM_71B3590_ARM",
+   "glb": "BLUM_71B3590_ARM.glb",
+   "gruppe": null,
+   "navn": "A dør nedre høyre hengsel z778 Blum 71B3590",
+   "matrise": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    661.0,
+    778.5,
+    342.7,
+    1.0
+   ]
+  },
+  {
+   "art": "BLUM_177H3100E",
+   "glb": "BLUM_177H3100E.glb",
+   "gruppe": null,
+   "navn": "A dør nedre høyre montasjeplate z778 Blum 177H3100E",
+   "matrise": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    661.0,
+    778.5,
+    344.0,
+    1.0
+   ]
+  },
   {
    "art": "BLUM_71B3590_KOPP",
    "glb": "BLUM_71B3590_KOPP.glb",
