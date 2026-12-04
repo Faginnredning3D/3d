@@ -1386,7 +1386,7 @@
    "art": "BLUM_71B3590_KOPP",
    "glb": "BLUM_71B3590_KOPP.glb",
    "gruppe": "Vitrine_V1_dor_1",
-   "navn": "Vitrine V1 dør 1 stil venstre hengsel z1650 Blum 71B3590",
+   "navn": "Vitrine V1 dør 1 stil venstre hengsel z1498 Blum 71B3590",
    "matrise": [
     -1.0,
     0.0,
@@ -1401,7 +1401,7 @@
     0.0,
     0.0,
     99.0,
-    1650.0,
+    1498.5,
     342.7,
     1.0
    ]
@@ -1410,7 +1410,7 @@
    "art": "BLUM_71B3590_ARM",
    "glb": "BLUM_71B3590_ARM.glb",
    "gruppe": null,
-   "navn": "Vitrine V1 dør 1 stil venstre hengsel z1650 Blum 71B3590",
+   "navn": "Vitrine V1 dør 1 stil venstre hengsel z1498 Blum 71B3590",
    "matrise": [
     -1.0,
     0.0,
@@ -1425,7 +1425,7 @@
     0.0,
     0.0,
     99.0,
-    1650.0,
+    1498.5,
     342.7,
     1.0
    ]
@@ -1434,7 +1434,7 @@
    "art": "BLUM_177H3100E",
    "glb": "BLUM_177H3100E.glb",
    "gruppe": null,
-   "navn": "Vitrine V1 dør 1 stil venstre montasjeplate z1650 Blum 177H3100E",
+   "navn": "Vitrine V1 dør 1 stil venstre montasjeplate z1498 Blum 177H3100E",
    "matrise": [
     -1.0,
     0.0,
@@ -1449,7 +1449,7 @@
     0.0,
     0.0,
     99.0,
-    1650.0,
+    1498.5,
     344.0,
     1.0
    ]
@@ -1602,7 +1602,7 @@
    "art": "BLUM_71B3590_KOPP",
    "glb": "BLUM_71B3590_KOPP.glb",
    "gruppe": "Vitrine_V1_dor_2",
-   "navn": "Vitrine V1 dør 2 stil høyre hengsel z1650 Blum 71B3590",
+   "navn": "Vitrine V1 dør 2 stil høyre hengsel z1498 Blum 71B3590",
    "matrise": [
     1.0,
     0.0,
@@ -1617,7 +1617,7 @@
     0.0,
     0.0,
     856.0,
-    1650.0,
+    1498.5,
     342.7,
     1.0
    ]
@@ -1626,7 +1626,7 @@
    "art": "BLUM_71B3590_ARM",
    "glb": "BLUM_71B3590_ARM.glb",
    "gruppe": null,
-   "navn": "Vitrine V1 dør 2 stil høyre hengsel z1650 Blum 71B3590",
+   "navn": "Vitrine V1 dør 2 stil høyre hengsel z1498 Blum 71B3590",
    "matrise": [
     1.0,
     0.0,
@@ -1641,7 +1641,7 @@
     0.0,
     0.0,
     856.0,
-    1650.0,
+    1498.5,
     342.7,
     1.0
    ]
@@ -1650,7 +1650,7 @@
    "art": "BLUM_177H3100E",
    "glb": "BLUM_177H3100E.glb",
    "gruppe": null,
-   "navn": "Vitrine V1 dør 2 stil høyre montasjeplate z1650 Blum 177H3100E",
+   "navn": "Vitrine V1 dør 2 stil høyre montasjeplate z1498 Blum 177H3100E",
    "matrise": [
     1.0,
     0.0,
@@ -1665,7 +1665,7 @@
     0.0,
     0.0,
     856.0,
-    1650.0,
+    1498.5,
     344.0,
     1.0
    ]
@@ -1818,7 +1818,7 @@
    "art": "BLUM_71B3590_KOPP",
    "glb": "BLUM_71B3590_KOPP.glb",
    "gruppe": "Vitrine_V2_dor_1",
-   "navn": "Vitrine V2 dør 1 stil venstre hengsel z1650 Blum 71B3590",
+   "navn": "Vitrine V2 dør 1 stil venstre hengsel z1498 Blum 71B3590",
    "matrise": [
     -1.0,
     0.0,
@@ -1833,7 +1833,7 @@
     0.0,
     0.0,
     894.0,
-    1650.0,
+    1498.5,
     342.7,
     1.0
    ]
@@ -1842,7 +1842,7 @@
    "art": "BLUM_71B3590_ARM",
    "glb": "BLUM_71B3590_ARM.glb",
    "gruppe": null,
-   "navn": "Vitrine V2 dør 1 stil venstre hengsel z1650 Blum 71B3590",
+   "navn": "Vitrine V2 dør 1 stil venstre hengsel z1498 Blum 71B3590",
    "matrise": [
     -1.0,
     0.0,
@@ -1857,7 +1857,7 @@
     0.0,
     0.0,
     894.0,
-    1650.0,
+    1498.5,
     342.7,
     1.0
    ]
@@ -1866,7 +1866,7 @@
    "art": "BLUM_177H3100E",
    "glb": "BLUM_177H3100E.glb",
    "gruppe": null,
-   "navn": "Vitrine V2 dør 1 stil venstre montasjeplate z1650 Blum 177H3100E",
+   "navn": "Vitrine V2 dør 1 stil venstre montasjeplate z1498 Blum 177H3100E",
    "matrise": [
     -1.0,
     0.0,
@@ -1881,7 +1881,7 @@
     0.0,
     0.0,
     894.0,
-    1650.0,
+    1498.5,
     344.0,
     1.0
    ]
@@ -2034,7 +2034,7 @@
    "art": "BLUM_71B3590_KOPP",
    "glb": "BLUM_71B3590_KOPP.glb",
    "gruppe": "Vitrine_V2_dor_2",
-   "navn": "Vitrine V2 dør 2 stil høyre hengsel z1650 Blum 71B3590",
+   "navn": "Vitrine V2 dør 2 stil høyre hengsel z1498 Blum 71B3590",
    "matrise": [
     1.0,
     0.0,
@@ -2049,7 +2049,7 @@
     0.0,
     0.0,
     1651.0,
-    1650.0,
+    1498.5,
     342.7,
     1.0
    ]
@@ -2058,7 +2058,7 @@
    "art": "BLUM_71B3590_ARM",
    "glb": "BLUM_71B3590_ARM.glb",
    "gruppe": null,
-   "navn": "Vitrine V2 dør 2 stil høyre hengsel z1650 Blum 71B3590",
+   "navn": "Vitrine V2 dør 2 stil høyre hengsel z1498 Blum 71B3590",
    "matrise": [
     1.0,
     0.0,
@@ -2073,7 +2073,7 @@
     0.0,
     0.0,
     1651.0,
-    1650.0,
+    1498.5,
     342.7,
     1.0
    ]
@@ -2082,7 +2082,7 @@
    "art": "BLUM_177H3100E",
    "glb": "BLUM_177H3100E.glb",
    "gruppe": null,
-   "navn": "Vitrine V2 dør 2 stil høyre montasjeplate z1650 Blum 177H3100E",
+   "navn": "Vitrine V2 dør 2 stil høyre montasjeplate z1498 Blum 177H3100E",
    "matrise": [
     1.0,
     0.0,
@@ -2097,7 +2097,7 @@
     0.0,
     0.0,
     1651.0,
-    1650.0,
+    1498.5,
     344.0,
     1.0
    ]
