@@ -391,23 +391,111 @@ def walk(node, mat, buckets, stats, kant=0, purch=None):
             faces = [f for f in faces if not i_lomme(pts, f[0], lom)]
             stats["lomme"] = stats.get("lomme", 0) + (foer - len(faces))
 
+        tp, tu = [], []
         for poly, polyt in faces:
             for j in range(1, len(poly) - 1):
+                hj, uv3 = [], []
                 for a in (0, j, j + 1):
                     vi = poly[a]
                     if vi >= len(world):
-                        continue
-                    b.idx.append(len(b.pos))
-                    b.pos.append(world[vi])
+                        break
+                    hj.append(world[vi])
                     if tc is not None and polyt and a < len(polyt) and polyt[a] < len(tc):
                         u, vv = tc[polyt[a]]
-                        b.uv.append((float(u), float(-vv)))
+                        uv3.append((float(u), float(-vv)))
                     else:
-                        b.uv.append((0.0, 0.0))
+                        uv3.append((0.0, 0.0))
+                if len(hj) == 3:
+                    tp.append(hj); tu.append(uv3)
+        if tp and not kant:
+            ny_p, ny_u = tett_sprekker(np.asarray(tp, float), np.asarray(tu, float))
+            if len(ny_p):
+                stats["sprekk"] = stats.get("sprekk", 0) + len(ny_p)
+                tp += list(ny_p); tu += list(ny_u)
+        for hj, uv3 in zip(tp, tu):
+            for q, uv in zip(hj, uv3):
+                b.idx.append(len(b.pos)); b.pos.append(np.asarray(q)); b.uv.append((float(uv[0]), float(uv[1])))
         stats["shapes"] += 1
         return
     for ch in node.get("children", []) or []:
         walk(ch, mat, buckets, stats, kant)
+
+
+def tett_sprekker(T, U, bredde=3.0):
+    """imos sin egen trekantdeling kan etterlate smale sprekker i plane flater (C017 hylleplater
+    21.12.2026: kile inntil 4 mm fra hakk til hakk, synlig som skraa strek). Per plan i delen:
+    lukking (buffer ut/inn) av trekantunionen finner smale aapninger. En aapning fylles bare naar
+    ingen annen flate i delen (vegg i et spor/fals) ligger langs kantene – ekte spor beholdes.
+    Returnerer bare NYE trekanter (pos, uv); eksisterende geometri roeres ikke."""
+    try:
+        from shapely.geometry import Polygon
+        from shapely.ops import unary_union
+        from shapely import constrained_delaunay_triangles
+    except Exception:
+        return [], []
+    N = np.cross(T[:, 1] - T[:, 0], T[:, 2] - T[:, 0]); L = np.linalg.norm(N, axis=1)
+    ok = L > 1e-3
+    if ok.sum() < 3:
+        return [], []
+    Nn = np.zeros_like(N); Nn[ok] = N[ok] / L[ok, None]
+    grupper = {}
+    for i in np.nonzero(ok)[0]:
+        n = Nn[i]; key = (tuple(np.round(n, 3)), round(float(np.dot(n, T[i, 0])), 1))
+        grupper.setdefault(key, []).append(i)
+    ut_p, ut_u = [], []
+    for (nk, d), ids in grupper.items():
+        if len(ids) < 3:
+            continue
+        n = np.asarray(nk, float); n /= np.linalg.norm(n)
+        e1 = np.cross(n, [1.0, 0, 0] if abs(n[0]) < 0.9 else [0, 1.0, 0]); e1 /= np.linalg.norm(e1)
+        e2 = np.cross(n, e1)
+        o = T[ids[0], 0]
+        P2 = np.stack([(T[ids] - o) @ e1, (T[ids] - o) @ e2], axis=-1)
+        uni = unary_union([Polygon(tr) for tr in P2])
+        lukket = uni.buffer(bredde, join_style=2).buffer(-bredde, join_style=2)
+        tillegg = lukket.difference(uni)
+        if tillegg.is_empty or tillegg.area < 1.0:
+            continue
+        andre = np.array([i for i in np.nonzero(ok)[0] if i not in set(ids)], int)
+        biter = getattr(tillegg, "geoms", [tillegg])
+        for bit in biter:
+            if bit.geom_type != "Polygon" or bit.area < 1.0:
+                continue
+            # vegg-test: midtpunkt av lange kanter paa biten – ligger en annen flate i delen der, er det et spor
+            vegg = False
+            ks = np.asarray(bit.exterior.coords)
+            if max(np.linalg.norm(b2 - a2) for a2, b2 in zip(ks[:-1], ks[1:])) < 20.0:
+                continue      # runde hull (hyllestift, hengsel) og smaa lommer: ikke en sprekk
+            for a2, b2 in zip(ks[:-1], ks[1:]):
+                if np.linalg.norm(b2 - a2) < 5.0 or not len(andre):
+                    continue
+                m2 = (a2 + b2) / 2; m3 = o + m2[0] * e1 + m2[1] * e2
+                A, B, C = T[andre, 0], T[andre, 1], T[andre, 2]
+                nn = Nn[andre]; dist = np.abs(np.einsum("ij,ij->i", m3 - A, nn))
+                naer = dist < 0.3
+                if not naer.any():
+                    continue
+                for k in np.nonzero(naer)[0]:
+                    v0, v1, v2 = C[k] - A[k], B[k] - A[k], m3 - A[k]
+                    d00, d01, d02, d11, d12 = v0 @ v0, v0 @ v1, v0 @ v2, v1 @ v1, v1 @ v2
+                    den = d00 * d11 - d01 * d01
+                    if abs(den) < 1e-9: continue
+                    uu = (d11 * d02 - d01 * d12) / den; vv = (d00 * d12 - d01 * d02) / den
+                    if uu >= -1e-3 and vv >= -1e-3 and uu + vv <= 1 + 1e-3:
+                        vegg = True; break
+                if vegg: break
+            if vegg:
+                continue
+            # UV: affin tilpasning fra planets trekanter (2D -> uv)
+            X = np.hstack([P2.reshape(-1, 2), np.ones((len(ids) * 3, 1))]); Y = U[ids].reshape(-1, 2)
+            M, *_ = np.linalg.lstsq(X, Y, rcond=None)
+            for tri2 in getattr(constrained_delaunay_triangles(bit), "geoms", []):
+                c = np.asarray(tri2.exterior.coords)[:3]
+                p3 = o + c[:, :1] * e1 + c[:, 1:2] * e2
+                if np.dot(np.cross(p3[1] - p3[0], p3[2] - p3[0]), n) < 0:
+                    p3 = p3[[0, 2, 1]]; c = c[[0, 2, 1]]
+                ut_p.append(p3); ut_u.append(np.hstack([c, np.ones((3, 1))]) @ M)
+    return ut_p, ut_u
 
 
 # ---------------------------------------------------------------- glb
