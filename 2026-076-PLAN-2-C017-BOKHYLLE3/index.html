@@ -233,7 +233,7 @@
   /* Ny versjon? GitHub Pages lar nettleseren gjenbruke siden i 10 min. Sjekk versjon.txt
      uten mellomlagring og last siden paa nytt (en gang) hvis den er utdatert. */
   (function () {
-    const SIDE_VERSJON = '20261221114151';
+    const SIDE_VERSJON = '20261221114239';
     fetch('versjon.txt', { cache: 'no-store' }).then(r => r.text()).then(v => {
       v = v.trim();
       let sist = null;
@@ -277,8 +277,8 @@
       shadow-softness="0.8"
       exposure="1"
       environment-image="neutral"
-      camera-orbit="20deg 78deg 7000m"
-      camera-target="2443m 1100m -3800m"
+      camera-orbit="20deg 78deg 4600m"
+      camera-target="1419m 1120m -3795m"
       min-camera-orbit="auto auto 120m"
       min-field-of-view="2deg"
       interpolation-decay="60">
