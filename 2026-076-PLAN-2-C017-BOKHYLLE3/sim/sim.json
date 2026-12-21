@@ -1,0 +1,320 @@
+{
+ "grupper": [
+  {
+   "id": "Skap_dor_venstre",
+   "glb": "Skap_dor_venstre.glb",
+   "type": "dor",
+   "pivot": [
+    874.4,
+    475.0,
+    -3606.0
+   ],
+   "vinkel": 110.0,
+   "fortegn": -1,
+   "indre": false
+  },
+  {
+   "id": "Skap_dor_hoyre",
+   "glb": "Skap_dor_hoyre.glb",
+   "type": "dor",
+   "pivot": [
+    1964.4,
+    475.0,
+    -3606.0
+   ],
+   "vinkel": 110.0,
+   "fortegn": 1,
+   "indre": false
+  }
+ ],
+ "beslag": [
+  {
+   "art": "BLUM_71B3590_KOPP",
+   "glb": "BLUM_71B3590_KOPP.glb",
+   "gruppe": "Skap_dor_venstre",
+   "navn": "Skap_dor_venstre hengselkopp",
+   "matrise": [
+    -1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0,
+    889.8,
+    226.5,
+    -3644.3,
+    1.0
+   ]
+  },
+  {
+   "art": "BLUM_71B3590_ARM",
+   "glb": "BLUM_71B3590_ARM.glb",
+   "gruppe": null,
+   "navn": "Skap_dor_venstre hengselarm",
+   "matrise": [
+    -1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0,
+    889.8,
+    226.5,
+    -3644.3,
+    1.0
+   ]
+  },
+  {
+   "art": "BLUM_177H3100E",
+   "glb": "BLUM_177H3100E.glb",
+   "gruppe": null,
+   "navn": "Skap_dor_venstre plate",
+   "matrise": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    898.3,
+    226.5,
+    -3643.0,
+    1.0
+   ]
+  },
+  {
+   "art": "BLUM_71B3590_KOPP",
+   "glb": "BLUM_71B3590_KOPP.glb",
+   "gruppe": "Skap_dor_venstre",
+   "navn": "Skap_dor_venstre hengselkopp",
+   "matrise": [
+    -1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0,
+    889.8,
+    723.5,
+    -3644.3,
+    1.0
+   ]
+  },
+  {
+   "art": "BLUM_71B3590_ARM",
+   "glb": "BLUM_71B3590_ARM.glb",
+   "gruppe": null,
+   "navn": "Skap_dor_venstre hengselarm",
+   "matrise": [
+    -1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0,
+    889.8,
+    723.5,
+    -3644.3,
+    1.0
+   ]
+  },
+  {
+   "art": "BLUM_177H3100E",
+   "glb": "BLUM_177H3100E.glb",
+   "gruppe": null,
+   "navn": "Skap_dor_venstre plate",
+   "matrise": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    898.3,
+    723.5,
+    -3643.0,
+    1.0
+   ]
+  },
+  {
+   "art": "BLUM_71B3590_KOPP",
+   "glb": "BLUM_71B3590_KOPP.glb",
+   "gruppe": "Skap_dor_hoyre",
+   "navn": "Skap_dor_hoyre hengselkopp",
+   "matrise": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1949.0,
+    226.5,
+    -3644.3,
+    1.0
+   ]
+  },
+  {
+   "art": "BLUM_71B3590_ARM",
+   "glb": "BLUM_71B3590_ARM.glb",
+   "gruppe": null,
+   "navn": "Skap_dor_hoyre hengselarm",
+   "matrise": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1949.0,
+    226.5,
+    -3644.3,
+    1.0
+   ]
+  },
+  {
+   "art": "BLUM_177H3100E",
+   "glb": "BLUM_177H3100E.glb",
+   "gruppe": null,
+   "navn": "Skap_dor_hoyre plate",
+   "matrise": [
+    -1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0,
+    1940.5,
+    226.5,
+    -3643.0,
+    1.0
+   ]
+  },
+  {
+   "art": "BLUM_71B3590_KOPP",
+   "glb": "BLUM_71B3590_KOPP.glb",
+   "gruppe": "Skap_dor_hoyre",
+   "navn": "Skap_dor_hoyre hengselkopp",
+   "matrise": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1949.0,
+    723.5,
+    -3644.3,
+    1.0
+   ]
+  },
+  {
+   "art": "BLUM_71B3590_ARM",
+   "glb": "BLUM_71B3590_ARM.glb",
+   "gruppe": null,
+   "navn": "Skap_dor_hoyre hengselarm",
+   "matrise": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1949.0,
+    723.5,
+    -3644.3,
+    1.0
+   ]
+  },
+  {
+   "art": "BLUM_177H3100E",
+   "glb": "BLUM_177H3100E.glb",
+   "gruppe": null,
+   "navn": "Skap_dor_hoyre plate",
+   "matrise": [
+    -1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0,
+    1940.5,
+    723.5,
+    -3643.0,
+    1.0
+   ]
+  }
+ ]
+}
