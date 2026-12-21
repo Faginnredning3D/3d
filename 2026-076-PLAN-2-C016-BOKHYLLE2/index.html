@@ -233,7 +233,7 @@
   /* Ny versjon? GitHub Pages lar nettleseren gjenbruke siden i 10 min. Sjekk versjon.txt
      uten mellomlagring og last siden paa nytt (en gang) hvis den er utdatert. */
   (function () {
-    const SIDE_VERSJON = '20261221092644';
+    const SIDE_VERSJON = '20261221092935';
     fetch('versjon.txt', { cache: 'no-store' }).then(r => r.text()).then(v => {
       v = v.trim();
       let sist = null;
@@ -318,7 +318,7 @@
         <dt>Rom</dt>
         <dd>C016, plan 2</dd>
         <dt>Mål</dt>
-        <dd class="kode">L 3999 + 2985&nbsp;mm (to vegger) &times; H 2200 &times; D 410&nbsp;mm</dd>
+        <dd class="kode">L 3999 &times; H 2200 &times; D 410&nbsp;mm</dd>
         <dt>Oppbygging</dt>
         <dd>&Aring;pen bokhylle med stolper og hylleplater, lukkede skap nederst</dd>
         <dt>Skap</dt>
