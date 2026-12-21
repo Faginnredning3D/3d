@@ -22,7 +22,23 @@
   "20 mm heltre eik, H 85, radius R5 i endene mot stolpene": "Roble macizo de 20 mm, alt. 85, radio R5 en los extremos hacia los montantes",
   "3 mm MDF, malt sort": "MDF de 3 mm, pintado en negro",
   "Tegning REV A, oppdatert 21.12.2026. Illustrasjonen er kun en rendering og kan avvike fra produksjonstegninger.": "Plano REV A, actualizado el 21.12.2026. La ilustración es solo un renderizado y puede diferir de los planos de producción.",
-  "Åpen bokhylle i fire seksjoner à 1000 med stolper og hylleplater. Lukkede skap nederst i de tre første seksjonene, åpne hyller i den siste.": "Estantería abierta en cuatro secciones de 1000 con montantes y baldas. Armarios cerrados abajo en las tres primeras secciones, baldas abiertas en la última."
+  "Åpen bokhylle i fire seksjoner à 1000 med stolper og hylleplater. Lukkede skap nederst i de tre første seksjonene, åpne hyller i den siste.": "Estantería abierta en cuatro secciones de 1000 con montantes y baldas. Armarios cerrados abajo en las tres primeras secciones, baldas abiertas en la última.",
+  "Presentasjon": "Presentación",
+  "Renderinger laget fra samme modell som tegningen. Trykk på et bilde for full størrelse. Rendering kan avvike fra originalen – tegningen gjelder.": "Renders hechos con el mismo modelo que el plano. Pulse una imagen para verla a tamaño completo. El render puede diferir del original: el plano prevalece.",
+  "Kjøkkenet sett fra hjørnet": "La cocina vista desde la esquina",
+  "Sett forfra": "Vista frontal",
+  "Sett fra motsatt hjørne": "Vista desde la esquina opuesta",
+  "Høyskap i nisjen": "Armarios altos en el nicho",
+  "Rendering: Kjøkkenet sett fra hjørnet": "Render: La cocina vista desde la esquina",
+  "Rendering: Sett forfra": "Rendering: Vista frontal",
+  "Rendering: Sett fra motsatt hjørne": "Render: Vista desde la esquina opuesta",
+  "Rendering: Høyskap i nisjen": "Render: Armarios altos en el nicho",
+  "Bokhylla sett fra venstre": "La estantería vista desde la izquierda",
+  "Rendering: Bokhylla sett fra venstre": "Rendering: La estantería vista desde la izquierda",
+  "Sett fra høyre": "Vista desde la derecha",
+  "Rendering: Sett fra høyre": "Rendering: Vista desde la derecha",
+  "Skapet med topp i eik": "El armario con tapa de roble",
+  "Rendering: Skapet med topp i eik": "Rendering: El armario con tapa de roble"
  },
  "maler": {}
 }

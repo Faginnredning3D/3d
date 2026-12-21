@@ -22,7 +22,23 @@
   "20 mm heltre eik, H 85, radius R5 i endene mot stolpene": "20 mm lity dąb, wys. 85, promień R5 na końcach przy słupkach",
   "3 mm MDF, malt sort": "MDF 3 mm, lakierowany na czarno",
   "Tegning REV A, oppdatert 21.12.2026. Illustrasjonen er kun en rendering og kan avvike fra produksjonstegninger.": "Rysunek REV A, zaktualizowany 21.12.2026. Ilustracja jest tylko wizualizacją i może odbiegać od rysunków produkcyjnych.",
-  "Åpen bokhylle i fire seksjoner à 1000 med stolper og hylleplater. Lukkede skap nederst i de tre første seksjonene, åpne hyller i den siste.": "Otwarty regał w czterech sekcjach po 1000 ze słupkami i półkami. Zamknięte szafki na dole w trzech pierwszych sekcjach, otwarte półki w ostatniej."
+  "Åpen bokhylle i fire seksjoner à 1000 med stolper og hylleplater. Lukkede skap nederst i de tre første seksjonene, åpne hyller i den siste.": "Otwarty regał w czterech sekcjach po 1000 ze słupkami i półkami. Zamknięte szafki na dole w trzech pierwszych sekcjach, otwarte półki w ostatniej.",
+  "Presentasjon": "Prezentacja",
+  "Renderinger laget fra samme modell som tegningen. Trykk på et bilde for full størrelse. Rendering kan avvike fra originalen – tegningen gjelder.": "Wizualizacje wykonane z tego samego modelu co rysunek. Kliknij obraz, aby zobaczyć pełny rozmiar. Wizualizacja może odbiegać od oryginału – obowiązuje rysunek.",
+  "Kjøkkenet sett fra hjørnet": "Kuchnia widziana z narożnika",
+  "Sett forfra": "Widok z przodu",
+  "Sett fra motsatt hjørne": "Widok z przeciwległego narożnika",
+  "Høyskap i nisjen": "Szafy wysokie we wnęce",
+  "Rendering: Kjøkkenet sett fra hjørnet": "Wizualizacja: Kuchnia widziana z narożnika",
+  "Rendering: Sett forfra": "Rendering: Widok z przodu",
+  "Rendering: Sett fra motsatt hjørne": "Wizualizacja: Widok z przeciwległego narożnika",
+  "Rendering: Høyskap i nisjen": "Wizualizacja: Szafy wysokie we wnęce",
+  "Bokhylla sett fra venstre": "Regał widziany z lewej",
+  "Rendering: Bokhylla sett fra venstre": "Rendering: Regał widziany z lewej",
+  "Sett fra høyre": "Widok z prawej",
+  "Rendering: Sett fra høyre": "Rendering: Widok z prawej",
+  "Skapet med topp i eik": "Szafka z dębowym blatem",
+  "Rendering: Skapet med topp i eik": "Rendering: Szafka z dębowym blatem"
  },
  "maler": {}
 }
