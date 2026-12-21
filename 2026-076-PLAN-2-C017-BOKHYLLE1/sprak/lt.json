@@ -11,7 +11,27 @@
   "endene er avrundet": "galai suapvalinti",
   "mot stolpene, på samme måte som hyllene.": "prie stovų, taip pat kaip lentynos.",
   "– riflet sylinderknott Ø17 mm.": "– rifliuota cilindrinė rankenėlė Ø17 mm.",
-  "3D-modell av bokhylle i rom C017": "Knygų lentynos 3D modelis patalpoje C017"
+  "3D-modell av bokhylle i rom C017": "Knygų lentynos 3D modelis patalpoje C017",
+  "Presentasjon": "Pristatymas",
+  "Renderinger laget fra samme modell som tegningen. Trykk på et bilde for full størrelse. Rendering kan avvike fra originalen – tegningen gjelder.": "Vizualizacijos sukurtos iš to paties modelio kaip brėžinys. Spustelėkite paveikslėlį, kad matytumėte visą dydį. Vizualizacija gali skirtis nuo originalo – galioja brėžinys.",
+  "Kjøkkenet sett fra hjørnet": "Virtuvė iš kampo",
+  "Sett forfra": "Vaizdas iš priekio",
+  "Sett fra motsatt hjørne": "Vaizdas iš priešingo kampo",
+  "Høyskap i nisjen": "Aukštos spintos nišoje",
+  "Rendering: Kjøkkenet sett fra hjørnet": "Vizualizacija: Virtuvė iš kampo",
+  "Rendering: Sett forfra": "Rendering: Vaizdas iš priekio",
+  "Rendering: Sett fra motsatt hjørne": "Vizualizacija: Vaizdas iš priešingo kampo",
+  "Rendering: Høyskap i nisjen": "Vizualizacija: Aukštos spintos nišoje",
+  "Bokhylla sett fra venstre": "Knygų lentyna iš kairės",
+  "Rendering: Bokhylla sett fra venstre": "Rendering: Knygų lentyna iš kairės",
+  "Sett fra høyre": "Vaizdas iš dešinės",
+  "Rendering: Sett fra høyre": "Rendering: Vaizdas iš dešinės",
+  "Skap og åpen hylleseksjon": "Spintelė ir atvira lentynų sekcija",
+  "Rendering: Skap og åpen hylleseksjon": "Rendering: Spintelė ir atvira lentynų sekcija",
+  "20 mm heltre eik, H 85, radius R5 i endene mot stolpene": "20 mm masyvo ąžuolas, A 85, R5 spindulys galuose prie stovų",
+  "3 mm MDF, malt sort": "3 mm MDF, dažyta juodai",
+  "Tegning REV A, oppdatert 21.12.2026. Illustrasjonen er kun en rendering og kan avvike fra produksjonstegninger.": "Brėžinys REV A, atnaujintas 2026-12-21. Iliustracija yra tik vizualizacija ir gali skirtis nuo gamybos brėžinių.",
+  "Åpen bokhylle i fire seksjoner à 1000 med stolper og hylleplater. Lukkede skap nederst i de tre første seksjonene, åpne hyller i den siste.": "Atvira knygų lentyna iš keturių 1000 sekcijų su stovais ir lentynomis. Uždaros spintelės apačioje pirmose trijose sekcijose, atviros lentynos paskutinėje."
  },
  "maler": {}
 }

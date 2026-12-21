@@ -11,7 +11,27 @@
   "endene er avrundet": "концы скруглены",
   "mot stolpene, på samme måte som hyllene.": "у стоек, так же как полки.",
   "– riflet sylinderknott Ø17 mm.": "– рифлёный цилиндрический кноб Ø17 мм.",
-  "3D-modell av bokhylle i rom C017": "3D-модель книжного стеллажа в помещении C017"
+  "3D-modell av bokhylle i rom C017": "3D-модель книжного стеллажа в помещении C017",
+  "Presentasjon": "Презентация",
+  "Renderinger laget fra samme modell som tegningen. Trykk på et bilde for full størrelse. Rendering kan avvike fra originalen – tegningen gjelder.": "Визуализации сделаны по той же модели, что и чертёж. Нажмите на изображение, чтобы увидеть его целиком. Визуализация может отличаться от оригинала – действует чертёж.",
+  "Kjøkkenet sett fra hjørnet": "Кухня из угла",
+  "Sett forfra": "Вид спереди",
+  "Sett fra motsatt hjørne": "Вид из противоположного угла",
+  "Høyskap i nisjen": "Высокие шкафы в нише",
+  "Rendering: Kjøkkenet sett fra hjørnet": "Визуализация: Кухня из угла",
+  "Rendering: Sett forfra": "Rendering: Вид спереди",
+  "Rendering: Sett fra motsatt hjørne": "Визуализация: Вид из противоположного угла",
+  "Rendering: Høyskap i nisjen": "Визуализация: Высокие шкафы в нише",
+  "Bokhylla sett fra venstre": "Стеллаж, вид слева",
+  "Rendering: Bokhylla sett fra venstre": "Rendering: Стеллаж, вид слева",
+  "Sett fra høyre": "Вид справа",
+  "Rendering: Sett fra høyre": "Rendering: Вид справа",
+  "Skap og åpen hylleseksjon": "Шкаф и открытая секция полок",
+  "Rendering: Skap og åpen hylleseksjon": "Rendering: Шкаф и открытая секция полок",
+  "20 mm heltre eik, H 85, radius R5 i endene mot stolpene": "Массив дуба 20 мм, В 85, радиус R5 на торцах у стоек",
+  "3 mm MDF, malt sort": "МДФ 3 мм, окрашен в чёрный",
+  "Tegning REV A, oppdatert 21.12.2026. Illustrasjonen er kun en rendering og kan avvike fra produksjonstegninger.": "Чертёж REV A, обновлён 21.12.2026. Иллюстрация — только визуализация и может отличаться от производственных чертежей.",
+  "Åpen bokhylle i fire seksjoner à 1000 med stolper og hylleplater. Lukkede skap nederst i de tre første seksjonene, åpne hyller i den siste.": "Открытый стеллаж из четырёх секций по 1000 со стойками и полками. Закрытые шкафы внизу в первых трёх секциях, открытые полки в последней."
  },
  "maler": {}
 }
