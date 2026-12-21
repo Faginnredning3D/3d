@@ -204,7 +204,13 @@ export async function startSim(o) {
       }
       if (x.userData.harKant || /^vegg$/i.test((x.material && x.material.name) || '')) return;
       if (x.material) { x.material.polygonOffset = true; x.material.polygonOffsetFactor = 1; x.material.polygonOffsetUnits = 1; }
-      const l = new THREE.LineSegments(new THREE.EdgesGeometry(x.geometry, 25), kantMat);
+      // Punktene avrundes til 0,1 mm før kantene finnes (som legg_til_kanter.py): imos-flater har nesten
+      // like hjørnepunkter, og uten avrunding tegnes diagonalene i plane flater som kanter (C017 hyller 21.12)
+      const g = x.geometry.clone(); g.computeBoundingBox();
+      const s = g.boundingBox.getSize(new THREE.Vector3()), q = Math.max(s.x, s.y, s.z) > 50 ? 10 : 10000;
+      const pa = g.attributes.position;
+      for (let i = 0; i < pa.array.length; i++) pa.array[i] = Math.round(pa.array[i] * q) / q;
+      const l = new THREE.LineSegments(new THREE.EdgesGeometry(g, 25), kantMat); g.dispose();
       l.raycast = () => {}; x.add(l); x.userData.harKant = true;
     });
     return obj;
