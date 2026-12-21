@@ -1,0 +1,15 @@
+{
+ "tekster": {
+  "Presentasjon": "Presentación",
+  "Renderinger laget fra samme modell som tegningen. Trykk på et bilde for full størrelse. Rendering kan avvike fra originalen – tegningen gjelder.": "Renders hechos con el mismo modelo que el plano. Pulse una imagen para verla a tamaño completo. El render puede diferir del original: el plano prevalece.",
+  "Sett forfra": "Vista frontal",
+  "Rendering: Sett forfra": "Render: Vista frontal",
+  "Servantbenken sett fra venstre": "El mueble de lavabo visto desde la izquierda",
+  "Rendering: Servantbenken sett fra venstre": "Render: El mueble de lavabo visto desde la izquierda",
+  "Sett fra høyre": "Vista desde la derecha",
+  "Rendering: Sett fra høyre": "Render: Vista desde la derecha",
+  "Benkeplate ovenfra": "Encimera vista desde arriba",
+  "Rendering: Benkeplate ovenfra": "Render: Encimera vista desde arriba"
+ },
+ "maler": {}
+}

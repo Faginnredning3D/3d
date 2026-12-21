@@ -1,0 +1,15 @@
+{
+ "tekster": {
+  "Presentasjon": "Pristatymas",
+  "Renderinger laget fra samme modell som tegningen. Trykk på et bilde for full størrelse. Rendering kan avvike fra originalen – tegningen gjelder.": "Vizualizacijos sukurtos iš to paties modelio kaip brėžinys. Spustelėkite paveikslėlį, kad matytumėte visą dydį. Vizualizacija gali skirtis nuo originalo – galioja brėžinys.",
+  "Sett forfra": "Vaizdas iš priekio",
+  "Rendering: Sett forfra": "Vizualizacija: Vaizdas iš priekio",
+  "Servantbenken sett fra venstre": "Praustuvo spintelė iš kairės",
+  "Rendering: Servantbenken sett fra venstre": "Vizualizacija: Praustuvo spintelė iš kairės",
+  "Sett fra høyre": "Vaizdas iš dešinės",
+  "Rendering: Sett fra høyre": "Vizualizacija: Vaizdas iš dešinės",
+  "Benkeplate ovenfra": "Stalviršis iš viršaus",
+  "Rendering: Benkeplate ovenfra": "Vizualizacija: Stalviršis iš viršaus"
+ },
+ "maler": {}
+}

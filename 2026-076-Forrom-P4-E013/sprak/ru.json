@@ -1,0 +1,15 @@
+{
+ "tekster": {
+  "Presentasjon": "Презентация",
+  "Renderinger laget fra samme modell som tegningen. Trykk på et bilde for full størrelse. Rendering kan avvike fra originalen – tegningen gjelder.": "Визуализации сделаны по той же модели, что и чертёж. Нажмите на изображение, чтобы увидеть его целиком. Визуализация может отличаться от оригинала – действует чертёж.",
+  "Sett forfra": "Вид спереди",
+  "Rendering: Sett forfra": "Визуализация: Вид спереди",
+  "Servantbenken sett fra venstre": "Тумба под раковину слева",
+  "Rendering: Servantbenken sett fra venstre": "Визуализация: Тумба под раковину слева",
+  "Sett fra høyre": "Вид справа",
+  "Rendering: Sett fra høyre": "Визуализация: Вид справа",
+  "Benkeplate ovenfra": "Столешница сверху",
+  "Rendering: Benkeplate ovenfra": "Визуализация: Столешница сверху"
+ },
+ "maler": {}
+}

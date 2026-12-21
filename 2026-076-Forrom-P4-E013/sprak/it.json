@@ -1,0 +1,15 @@
+{
+ "tekster": {
+  "Presentasjon": "Presentazione",
+  "Renderinger laget fra samme modell som tegningen. Trykk på et bilde for full størrelse. Rendering kan avvike fra originalen – tegningen gjelder.": "Render realizzati dallo stesso modello del disegno. Clicca su un’immagine per la dimensione intera. Il render può differire dall’originale: vale il disegno.",
+  "Sett forfra": "Vista frontale",
+  "Rendering: Sett forfra": "Render: Vista frontale",
+  "Servantbenken sett fra venstre": "Il mobile lavabo visto da sinistra",
+  "Rendering: Servantbenken sett fra venstre": "Render: Il mobile lavabo visto da sinistra",
+  "Sett fra høyre": "Vista da destra",
+  "Rendering: Sett fra høyre": "Render: Vista da destra",
+  "Benkeplate ovenfra": "Piano visto dall’alto",
+  "Rendering: Benkeplate ovenfra": "Render: Piano visto dall’alto"
+ },
+ "maler": {}
+}

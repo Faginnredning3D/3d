@@ -1,0 +1,15 @@
+{
+ "tekster": {
+  "Presentasjon": "Prezentacja",
+  "Renderinger laget fra samme modell som tegningen. Trykk på et bilde for full størrelse. Rendering kan avvike fra originalen – tegningen gjelder.": "Wizualizacje wykonane z tego samego modelu co rysunek. Kliknij obraz, aby zobaczyć pełny rozmiar. Wizualizacja może odbiegać od oryginału – obowiązuje rysunek.",
+  "Sett forfra": "Widok z przodu",
+  "Rendering: Sett forfra": "Wizualizacja: Widok z przodu",
+  "Servantbenken sett fra venstre": "Szafka umywalkowa widziana z lewej",
+  "Rendering: Servantbenken sett fra venstre": "Wizualizacja: Szafka umywalkowa widziana z lewej",
+  "Sett fra høyre": "Widok z prawej",
+  "Rendering: Sett fra høyre": "Wizualizacja: Widok z prawej",
+  "Benkeplate ovenfra": "Blat widziany z góry",
+  "Rendering: Benkeplate ovenfra": "Wizualizacja: Blat widziany z góry"
+ },
+ "maler": {}
+}
