@@ -9,7 +9,7 @@ side, kilde, teg_tekst = sys.argv[1], sys.argv[2], sys.argv[3]
 stamp = time.strftime("%Y%m%d%H%M%S")
 t = open(os.path.join(side, "index.html"), encoding="utf-8").read()
 
-pdfnavn = re.search(r'class="lastned" href="([^"?]+)', t).group(1)
+pdfnavn = re.search(r'class="lastned" href="([^"?]+)', t.split('id="tegninger"', 1)[1]).group(1)  # kun Tegninger-seksjonen (ikke detalj-PDF i spalten)
 shutil.copy(os.path.join(kilde, "samlet.pdf"), os.path.join(side, pdfnavn))
 
 sd = os.path.join(side, "sider")
